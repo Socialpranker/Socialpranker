@@ -1,4 +1,4 @@
-<a href="https://socialpranker.github.io"><img src="banner.png" width="100%" alt="A small figure wired by a glowing cable to a giant voxel skull in a jester hat that is breaking through a red wall of data"></a>
+<a href="https://socialpranker.github.io"><picture><source media="(prefers-reduced-motion: reduce)" srcset="banner.png"><img src="banner.webp" width="100%" alt="A small figure wired by a glowing cable to a giant voxel skull in a jester hat that is breaking through a red wall of data"></picture></a>
 
 I read other people's open source and look for two things: the bug an issue is really about, and the vulnerability nobody has reported yet. AI agents do most of the reading. I decide what gets sent, and vulnerabilities go to the maintainers privately first.
 
