@@ -17,4 +17,4 @@ I read other people's open source and look for two things: the bug an issue is r
 
 All fifteen are on [socialpranker.github.io](https://socialpranker.github.io), along with how I look for them and how I report them.
 
-Ordinary bugs get fixed too, for example in [Svelte](https://github.com/sveltejs/svelte/pull/18591), [restic](https://github.com/restic/restic/pull/21944), [Vector](https://github.com/vectordotdev/vector/pull/25803), [certmagic](https://github.com/caddyserver/certmagic/pull/394) and [rclone](https://github.com/rclone/rclone/pull/9597). My own tools are pinned below.
+Ordinary bugs get fixed too, for example in [Svelte](https://github.com/sveltejs/svelte/pull/18591), [restic](https://github.com/restic/restic/pull/21944), [Vector](https://github.com/vectordotdev/vector/pull/25803), [certmagic](https://github.com/caddyserver/certmagic/pull/394) and [rclone](https://github.com/rclone/rclone/pull/9597). More than twenty of my fixes are merged in [uutils coreutils](https://github.com/uutils/coreutils/pulls?q=is%3Apr+author%3ASocialpranker+is%3Amerged), the Rust rewrite of the basic Unix commands. My own tools are pinned below.
